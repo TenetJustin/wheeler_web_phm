@@ -10,9 +10,9 @@ import { Scene03 } from "./Scene03";
 const logs = [
   {
     code: "MISSION LOG · 01",
-    title: "Wheeler / 椰子",
-    lead: "AI Native Generalist｜AI Product Explorer｜Vibe Coding 爱好者",
-    body: ["发掘有趣的 AI，探索 AI、产品和现实问题的交叉点。", "一个原本研究海洋的人类，在 AI 时代开始探索新的未知领域。"],
+    title: "ORBITAL OBSERVER / A-17",
+    lead: "AI Systems Observer｜Prototype Designer｜Field Researcher",
+    body: ["发掘有趣的信号，探索 AI、产品和现实问题的交叉点。", "一个虚构的观测员，在智能时代开始探索新的未知领域。"],
   },
   {
     code: "ORIGIN · OCEAN SCIENCE",
@@ -29,8 +29,8 @@ const logs = [
   {
     code: "PETROV-LINE · COSMIC OBSERVER",
     title: "COSMIC OBSERVER",
-    lead: "你好，我是椰子 Wheeler。",
-    body: ["一名对宇宙充满好奇的观察者与探索者。", "用代码与数据追逐未知，记录遥远的信号，思考存在的意义。"],
+    lead: "你好，我是 A-17 观测员。",
+    body: ["一名对宇宙充满好奇的观察者与探索者。", "用代码与数据追逐未知，记录遥远的信号，思考系统与人的关系。"],
   },
 ];
 

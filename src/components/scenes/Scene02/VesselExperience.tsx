@@ -11,18 +11,18 @@ import { Scene02 } from "./Scene02";
 const scans = [
   {
     code: "IDENTITY / 01",
-    leftTitle: "Wheeler Li / 椰子",
-    leftItems: ["AI native generalist", "Vibe Coding 爱好者", "Ocean Science → AI"],
-    center: ["一个研究海洋的人类，", "正在用 AI 与代码探索新的未知领域。"],
+    leftTitle: "ORBITAL CREW / A-17",
+    leftItems: ["AI systems observer", "Prototype designer", "Signal analysis → field research"],
+    center: ["一个虚构的观测员，", "正在用 AI 与代码整理未知信号。"],
     rightTitle: "保持好奇",
     rightItems: ["从问题出发", "快速构建与验证"],
     footer: "与 AI 一起，把想法变成可体验的产品",
   },
   {
     code: "MISSION / 02",
-    leftTitle: "发掘有趣的 AI",
+    leftTitle: "发现有趣的信号",
     leftItems: ["寻找值得被创造的产品", "观察人与技术的新关系"],
-    center: ["从 Ocean Science 出发，", "在产品、现实问题与 AI 之间寻找交叉点。"],
+    center: ["从观测数据出发，", "在产品、现实问题与 AI 之间寻找交叉点。"],
     rightTitle: "探索 AI 产品",
     rightItems: ["现实问题的交叉点", "从洞察走向原型"],
     footer: "让想法成为可被体验的未来",
@@ -35,39 +35,39 @@ const scans = [
     rightTitle: "持续学习",
     rightItems: ["English for global exploration", "CET-6｜IELTS 7.0"],
     links: [
-      { label: "OriginSphere ↗", href: "https://tenetjustin.github.io/originsphere/" },
-      { label: "Experjectory ↗", href: "https://experjectory.top" },
+      { label: "Signal Atlas ↗", href: "https://example.com" },
+      { label: "Field Notes ↗", href: "https://example.com" },
     ],
     footer: "用工具放大好奇心与创造力",
   },
   {
     code: "EXPERIENCE / 04",
     leftTitle: "现场推进者",
-    leftItems: ["校棒球队队长｜从 0 到 1 组建团队", "学生会外联｜合作沟通与活动执行", "现场协调与问题推进"],
+    leftItems: ["远程观测小组｜从 0 到 1 组建团队", "跨站协作｜合作沟通与任务执行", "现场协调与问题推进"],
     center: ["把模糊的问题拆成可执行的下一步，", "在真实现场推进协作、验证与交付。"],
     rightTitle: "跨学科实践",
-    rightItems: ["入境旅行服务需求验证", "海洋与气象数据分析", "Python · MATLAB · NetCDF · ERA5"],
+    rightItems: ["公共信息服务需求验证", "环境与轨道数据分析", "Python · JavaScript · 数据可视化"],
     footer: "从海洋科学出发，在现实问题中持续构建",
   },
   {
     code: "EDUCATION / 05",
-    leftTitle: "上海海洋大学",
-    leftItems: ["本科｜2024.09 – 2028.06（预计）", "海洋科学类 · 物理海洋", "CET-6｜IELTS 7.0"],
-    center: ["从海洋中的风与浪出发，", "用数据、模型和实验理解自然系统。"],
+    leftTitle: "ORBITAL RESEARCH SCHOOL",
+    leftItems: ["研究档案｜2024 – 2028", "环境数据与交互系统", "多语言资料检索"],
+    center: ["从环境中的风与浪出发，", "用数据、模型和实验理解复杂系统。"],
     rightTitle: "可到现场",
-    rightItems: ["跨学科沟通与英文资料检索", "cv.ha7ch.com/seacoconut"],
-    footer: "Ocean Science → Artificial Intelligence",
+    rightItems: ["跨学科沟通与英文资料检索", "演示档案 · CLASSIFIED"],
+    footer: "Field Science → Artificial Intelligence",
   },
   {
     code: "PROJECTS / 06",
-    leftTitle: "Experjectory",
-    leftItems: ["AI 求职与经历匹配产品", "经历资产库｜JD 解析｜证据匹配", "真实性等级 L1–L6 与可解释推荐"],
+    leftTitle: "SIGNAL ATLAS",
+    leftItems: ["AI 信号与任务匹配产品", "观测资产库｜任务解析｜证据匹配", "可信等级 L1–L6 与可解释推荐"],
     center: ["从需求分析、数据结构到前后端开发，", "独立把模糊概念推进为可注册的线上 MVP。"],
-    rightTitle: "OriginSphere",
-    rightItems: ["AI 创作资产与过程溯源平台", "记录模型、素材、版本与参与者", "围绕真实访谈收敛 MVP 范围"],
+    rightTitle: "FIELD NOTES",
+    rightItems: ["AI 创作资产与过程溯源平台", "记录模型、素材、版本与参与者", "围绕观测任务收敛 MVP 范围"],
     links: [
-      { label: "Experjectory ↗", href: "https://experjectory.top" },
-      { label: "OriginSphere ↗", href: "https://tenetjustin.github.io/originsphere/" },
+      { label: "Signal Atlas ↗", href: "https://example.com" },
+      { label: "Field Notes ↗", href: "https://example.com" },
     ],
     footer: "寻找值得被创造的产品",
   },
@@ -127,7 +127,7 @@ export function VesselExperience() {
 
       <div className="scene-progress">{scans.map((_, i) => <button key={i} className={i === scan ? "active" : ""} onClick={() => setScan(i)} aria-label={`叙事阶段 ${i + 1}`} />)}</div>
       <button className="continue-cta" onClick={() => setDeparting(true)}>前往飞船出口 <span>→</span></button>
-      <p className="subtitle">Rocky 正在继续介绍 Wheeler...</p>
+      <p className="subtitle">Rocky 正在继续介绍这份演示档案...</p>
       <CinematicTransition active={departing} label="AIRLOCK OPEN · LEAVING MOTHERSHIP" onCovered={enterOrbit} />
     </main>
   );

@@ -27,10 +27,10 @@ export function HomeExperience() {
       <AnimatePresence mode="wait">
         <motion.section key={mode} className="hero" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.8 }}>
           <p className="eyebrow">HUMAN EXPLORATION ARCHIVE · 01</p>
-          <h1>欢迎来到椰子Wheeler的个人网站</h1>
+          <h1>欢迎来到星际观测站演示档案</h1>
           <span className="hero-line" />
           <button className="primary-cta" onClick={() => setDeparting(true)}>开始 <b>Get Started</b><span>→</span></button>
-          <p className="tagline">探索宇宙 · 记录灵感 · 构建未来</p>
+          <p className="tagline">探索宇宙 · 记录信号 · 构建未来</p>
         </motion.section>
       </AnimatePresence>
       <aside className="telemetry telemetry-left"><strong>{mode === "petrov" ? "PETROV-LINE MODE" : "NORMAL MODE"}</strong><span>WAVELENGTH　{mode === "petrov" ? "700–10000nm" : "500–700nm"}</span><span>RESOLUTION　0.01″</span></aside>

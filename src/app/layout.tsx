@@ -7,18 +7,18 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ??
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Wheeler Universe｜椰子的未来探索档案",
+  title: "Orbital Archive｜星际观测站演示",
   description: "从海洋科学驶向人工智能未知领域的沉浸式个人宇宙。",
   openGraph: {
-    title: "Wheeler Universe",
+    title: "Orbital Archive",
     description: "Ocean Science · Artificial Intelligence · Future Exploration",
     type: "website",
     locale: "zh_CN",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Wheeler Universe 深空探索档案" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Orbital Archive 星际观测站演示" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wheeler Universe",
+    title: "Orbital Archive",
     description: "Ocean Science · Artificial Intelligence · Future Exploration",
     images: ["/og.png"],
   },
